@@ -1,0 +1,2 @@
+# Welcome to the LuxsOABExtensions wiki!
+LuxsOABExtensions (LOABE) is a mod that other than adding OAB QoL changes and features, it also adds a way for other modders to modify the game's OAB Part list by adding new Sizes(Xtra Small, Small, Medium) and Size Labels(XS, SM, MD).

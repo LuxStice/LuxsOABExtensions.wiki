@@ -48,7 +48,7 @@ A struct holding all the parts and their target sizes.
 ## Properties
 * `LOABESizeID` - string - This holds an indentifier for which size the parts on this `LOABEPartData` should be set to. Goes as folows
   * `LOABESize.ID` - "1", "12", "123" - Should be all numbers. The parser will detect it if its Parseable into an `int`
-  * `LOABESize.AbbreviatedName` - "[XS]", "[SM]", "[Mk2]" - The parser will detect if the text is enclosed by straight brackets (`[`text`]`)
+  * `LOABESize.AbbreviatedName` - "[XS]", "[SM]", "[Mk2]" - The parser will detect if the text is enclosed by square brackets (`[`text`]`)
   * `LOABESize.FullName` - "X-Small", "Small", "MARK2" - As a last case, the parser will look for the full name of the `LOABESize`
 * `partNames` - Collection of strings - all the `partName`s that should be set to the `LOABESizeID`s size. Each `partName` needs to be enclosed in quotation marks (`"`text`"`) separated by commas (`"partName1", "partName2", "partName3"`)
 

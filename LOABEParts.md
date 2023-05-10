@@ -40,7 +40,7 @@ A helper struct that allows for modders to put various changes inside one .cfg f
 
 ## Properties
 * `mod` - string - Your mod's name. currently it only affects logging (might be helpful to diagnose why your `LOABE.cfg` isn't working).
-* `LOABEPartData` - Collection of LOABEPartData - This is a list that holds all of yours changes
+* `LOABEPartData` - Collection of `LOABEPartData` - This is a list that holds all of yours changes
 
 # LOABEPartData
 A struct holding all the parts and their target sizes.

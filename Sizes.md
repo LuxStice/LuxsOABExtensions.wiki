@@ -5,7 +5,7 @@ Each size should have its own configuration following the file naming of `ÌD - 
 
 These files must exclusively be placed inside `BepInEx/plugins/luxsoabextensions/Sizes`.
 
-Example file below:
+## Example file
 ```cs
 {
   "ID": 1,

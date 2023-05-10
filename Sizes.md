@@ -32,6 +32,6 @@ These files must exclusively be placed inside `BepInEx/plugins/luxsoabextensions
 
 # How to add new sizes
 1. Check other sizes and choose an ID that has not been used yet.
-2. Create a .cfg file based on the configuration shown in here,
-3. Paste that .cfg into `BepInEx/plugins/luxsoabextensions/Sizes`
+2. Create a .cfg file based on the configuration shown in [here](https://github.com/LuxStice/LuxsOABExtensions/wiki/Sizes/_edit#example-file).
+3. Paste that .cfg into `BepInEx/plugins/luxsoabextensions/Sizes`.
 4. Enjoy your new label!
